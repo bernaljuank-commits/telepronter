@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-11-30",
+  "titulo": "Black Friday récord online y menos gente en tiendas: qué hacer en tu negocio",
+  "duracionMin": 4,
+  "bloques": [
+    {
+      "etiqueta": "Apertura",
+      "texto": "Hola, ¿qué tal? Soy Alfredo González, corredor de negocios de Florida, y esto es ¿Qué pasa en Florida?\n\nHoy es Cyber Monday... y los números del fin de semana de Acción de Gracias ya salieron. Te adelanto algo: la gente gastó más que nunca... pero fue menos a las tiendas. Y eso le habla directo a tu negocio."
+    },
+    {
+      "etiqueta": "La noticia",
+      "texto": "Según Adobe Analytics, el Black Friday de este año dejó trece mil cien millones de dólares en ventas por internet en Estados Unidos. Es un récord... un once por ciento más que el año pasado. Y el Día de Acción de Gracias sumó otros siete mil cien millones.\n\nPara hoy, Cyber Monday, Adobe pronostica quince mil cien millones de dólares. Sería el primer día de la historia en pasar los quince mil millones en compras en línea.\n\nPero mira el otro lado... Sensormatic, la firma que mide el tráfico en tiendas, reportó que el Black Friday hubo cuatro punto dos por ciento menos visitantes en las tiendas físicas que el año pasado.\n\nAquí en el Sur de Florida, CBS Miami mostró el Dolphin Mall lleno de gente buscando ofertas. O sea... el cliente sigue saliendo, pero sale con un objetivo muy claro.\n\nY hay un dato nuevo: las visitas que llegan a una tienda en línea recomendadas por herramientas de inteligencia artificial, como los chatbots, compraron un sesenta y ocho por ciento más que el resto del tráfico, de nuevo según Adobe."
+    },
+    {
+      "etiqueta": "Qué significa para los negocios",
+      "texto": "¿Qué me dice esto como corredor de negocios? Tres cosas.\n\nPrimero... el consumidor no dejó de gastar, pero cambió la forma. Grant Gustafson, de Sensormatic, lo resumió así a la agencia AP: \"menos viajes, pero viajes más valiosos\". El que entra a tu local ya investigó, ya comparó precios... y viene a comprar.\n\nSegundo... parte del aumento es inflación. La Federación Nacional de Minoristas calcula que los precios más altos explican cerca de la mitad del crecimiento de esta temporada. Vender más dólares no siempre es vender más unidades... ni ganar más margen.\n\nTercero... el negocio que no aparece en internet se está quedando fuera de la conversación. Y eso ya no es solo Google: ahora el cliente le pregunta a una inteligencia artificial dónde comprar.\n\n¿Quién gana? El comercio que vende en tienda y en línea a la vez, los restaurantes y servicios con buena reputación digital... y las plazas comerciales con tráfico de destino. ¿Quién sufre? El local que dependía solo de la gente que pasaba caminando.\n\nY si vas a comprar o vender un negocio, ojo con esto: un comprador hoy mira cuánto vende el negocio por internet, cuántas reseñas tiene y si sus clientes repiten. Eso ya pesa en el precio."
+    },
+    {
+      "etiqueta": "Mi consejo",
+      "texto": "Mi consejo, en tres pasos.\n\nUno... actualiza hoy mismo tu perfil de Google, tus horarios, tus fotos y tus precios. Si una inteligencia artificial va a recomendar un negocio, que tenga buena información del tuyo.\n\nDos... ofrece comprar en línea y recoger en tienda, o pedir por WhatsApp. El cliente que viene con un objetivo quiere entrar, pagar y salir.\n\nTres... mide tu margen, no solo tus ventas. Revisa cuánto te cuestan los descuentos y las comisiones de pago a plazos, y cierra diciembre con números claros. Esos números son los que valen el día que quieras vender tu negocio."
+    },
+    {
+      "etiqueta": "Despedida",
+      "texto": "La temporada apenas empieza... y diciembre todavía puede ser tu mejor mes si te preparas bien. Y recuerda: si estás pensando en comprar o vender un negocio en Florida, estoy a tu orden para asesorarte, con gusto y sin compromiso. Escríbeme a alfredo arroba negociosenflorida punto com, o llámame al siete, ocho, seis... cuatro, ocho, seis... tres, seis, uno, cinco. Soy Alfredo González, de International Business Group. Suscríbete al canal Negocios en Florida... y nos vemos en el próximo ¿Qué pasa en Florida? ¡Éxito en tus negocios!"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Tech Times / Adobe Analytics: Black Friday online $13.1 mil millones e IA",
+      "url": "https://www.techtimes.com/articles/331795/20261130/black-friday-online-sales-hit-131-billion-ai-referred-visits-turn-sales-68-more-often.htm"
+    },
+    {
+      "nombre": "AP vía Boston Globe: Cyber Monday podría superar $15 mil millones",
+      "url": "https://www.bostonglobe.com/2026/11/30/business/cyber-monday/"
+    },
+    {
+      "nombre": "CBS News Miami: compradores llenan el Dolphin Mall en Black Friday",
+      "url": "https://www.cbsnews.com/miami/news/dolphin-mall-black-friday-11-27-2026/"
+    },
+    {
+      "nombre": "The Florida Press: Black Friday 2026 en Florida, NRF, Adobe y Salesforce",
+      "url": "https://www.thefloridapress.com/news/black-friday-2026-necessities-join-gifts-in-florida-shopping-carts-as-ai-tools-a"
+    }
+  ]
+}
