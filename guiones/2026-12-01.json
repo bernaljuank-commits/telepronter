@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-12-01",
+  "titulo": "Encuesta JPMorgan: el consumidor de Miami recorta gastos. Qué hacer en tu negocio",
+  "duracionMin": 4,
+  "bloques": [
+    {
+      "etiqueta": "Apertura",
+      "texto": "Hola, ¿qué tal? Soy Alfredo González, corredor de negocios de Florida, y esto es ¿Qué pasa en Florida?\n\nCasi seis de cada diez personas en el Sur de Florida dicen que están saliendo menos a comer. Si tienes un restaurante... o cualquier negocio que vive del cliente local... este dato te interesa."
+    },
+    {
+      "etiqueta": "La noticia",
+      "texto": "JPMorgan Chase publicó su primera encuesta Community Outlook sobre el área de Miami... que incluye Miami, Fort Lauderdale y West Palm Beach. La hizo la firma Morning Consult, por internet, entre finales de agosto y mediados de septiembre... con unos seiscientos residentes del área.\n\nLos números... El cuarenta y cuatro por ciento dice que la economía local está peor que hace unos años. Solo el treinta y siete por ciento describe sus finanzas personales como positivas... y el treinta y nueve por ciento dice que se siente apretado.\n\nPor el alza en el supermercado... el cincuenta y siete por ciento redujo lo que gasta en restaurantes... y el cuarenta y cinco por ciento, en entretenimiento. Para estas fiestas, el cincuenta y cinco por ciento piensa gastar menos en regalos que el año pasado... y el cincuenta y cuatro por ciento, menos en viajes.\n\nY la vivienda... el cincuenta y siete por ciento dice que no es asequible. Y más de un tercio de los inquilinos, el treinta y siete por ciento, gasta la mitad o más de su ingreso en la renta.\n\nOjo... la encuesta tiene un margen de error de alrededor de cuatro puntos. Pero la tendencia es clara."
+    },
+    {
+      "etiqueta": "Qué significa para los negocios",
+      "texto": "Esto pega primero a los negocios de gasto discrecional... restaurantes, bares, entretenimiento, tiendas de regalos, agencias de viaje, salones de belleza. Es lo primero que la familia recorta cuando la renta y el supermercado aprietan.\n\n¿Quién resiste mejor? Los negocios de necesidad... los servicios esenciales, las reparaciones, la comida a buen precio... y quien ofrece valor claro por cada dólar.\n\nHay otro efecto que muchos no ven. Si tus empleados pagan la mitad de su sueldo en renta... van a buscar dónde les paguen más. Retener al buen empleado te va a costar más.\n\nY aquí te hablo como broker. Si vas a comprar un restaurante o un comercio en el Sur de Florida... no te quedes con las ventas del año completo. Mira mes por mes los últimos doce meses... el ticket promedio... y si los clientes repiten. Y si vas a vender... un negocio que mantiene sus ventas cuando el consumidor aprieta vale más. Demuéstralo con números."
+    },
+    {
+      "etiqueta": "Mi consejo",
+      "texto": "Primero... dale al cliente razones para venir. Un menú del día, un paquete, un programa de clientes frecuentes. Ofrece valor... sin regalar tu margen.\n\nSegundo... cuida tu flujo de caja en diciembre y enero. Compra inventario con prudencia y revisa cada gasto fijo.\n\nTercero... cuida a tu gente. Un horario flexible o un pequeño incentivo cuesta menos que reemplazar a un buen empleado."
+    },
+    {
+      "etiqueta": "Despedida",
+      "texto": "Cuando el cliente cuida cada dólar... gana el negocio que le da más por ese dólar. Y recuerda: si estás pensando en comprar o vender un negocio en Florida, estoy a tu orden para asesorarte, con gusto y sin compromiso. Escríbeme a alfredo arroba negociosenflorida punto com, o llámame al siete, ocho, seis... cuatro, ocho, seis... tres, seis, uno, cinco. Soy Alfredo González, de International Business Group. Suscríbete al canal Negocios en Florida... y nos vemos en el próximo ¿Qué pasa en Florida? ¡Éxito en tus negocios!"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "JPMorganChase: encuesta Community Outlook de Miami",
+      "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/miami-community-outlook"
+    },
+    {
+      "nombre": "Trend: 44% de residentes de Miami ve la economía en declive (29 nov 2026)",
+      "url": "https://www.trend.az/world/us/4251806.html"
+    }
+  ]
+}
