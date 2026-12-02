@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-02",
+  "titulo": "La Fed sube tasas la próxima semana: lo que cuesta comprar un negocio",
+  "duracionMin": 4,
+  "bloques": [
+    {
+      "etiqueta": "Apertura",
+      "texto": "Hola, ¿qué tal? Soy Alfredo González, corredor de negocios de Florida, y esto es ¿Qué pasa en Florida?\n\nEl dinero se está poniendo más caro... y no lo digo yo. Lo dicen los mercados, que ya dan casi por hecho que la Reserva Federal va a subir las tasas de interés la semana que viene. Si estás pensando en comprar un negocio con un préstamo... o en vender el tuyo... esto te toca de lleno."
+    },
+    {
+      "etiqueta": "La noticia",
+      "texto": "Vamos con los datos. Este martes, primero de diciembre, el rendimiento del bono del Tesoro a diez años volvió a pasar del cinco por ciento... cerró cerca de cinco punto cero cinco, según Mortgage Professional America.\n\n¿Por qué subió? Porque la economía sigue fuerte. Según la agencia Reuters, en octubre había casi siete millones setecientos cuarenta mil empleos vacantes en Estados Unidos... el nivel más alto desde mayo de dos mil veinticuatro. Y los despidos bajaron a su nivel más bajo en unos dos años y medio.\n\nCon eso, y con la inflación todavía alta... Reuters informa que se espera que la Reserva Federal suba su tasa un cuarto de punto en su reunión del ocho y nueve de diciembre... hasta un rango de cuatro a cuatro punto veinticinco por ciento. Y algunos economistas esperan otra subida en enero.\n\nY aquí en Florida ya se siente. La encuesta de confianza del consumidor de la Universidad de Florida, publicada esta semana, muestra que la opinión de la gente sobre sus finanzas actuales bajó por octavo mes seguido. El economista Héctor Sandoval lo atribuye a la inflación y al alto costo del crédito."
+    },
+    {
+      "etiqueta": "Qué significa para los negocios",
+      "texto": "Ahora... ¿qué significa esto para tu negocio? Te lo digo como broker, con más de veinticinco años en esto.\n\nPrimero, el crédito. La tasa prima de los bancos está hoy en siete por ciento, según NerdWallet. Si la Fed sube, lo normal es que la prima suba a siete punto veinticinco en pocos días. Y los préstamos de la SBA, que son la forma más común de financiar la compra de un negocio pequeño, suelen ir atados a esa tasa prima. Hoy un préstamo SBA de tasa variable anda entre diez y trece y medio por ciento.\n\n¿Y cuánto es un cuarto de punto? En un préstamo de quinientos mil dólares... son unos mil doscientos cincuenta dólares más de intereses al año. Y se suma a lo que ya subió.\n\nSegundo, el comprador. Con el crédito más caro, el comprador va a mirar con lupa el flujo de caja. Va a pagar por lo que el negocio produce de verdad... no por promesas.\n\nTercero, el vendedor. Si vendes, prepárate para negociar la estructura del trato... por ejemplo, financiar tú una parte. Los negocios con buenos números se siguen vendiendo... los de libros desordenados se quedan."
+    },
+    {
+      "etiqueta": "Mi consejo",
+      "texto": "Mi consejo... tres cosas.\n\nUno: si estás comprando, pide ya tu precalificación y pregunta si puedes fijar la tasa. Haz tus números con una tasa un punto más alta. Si el negocio aguanta... vas bien.\n\nDos: si estás vendiendo, ordena tus estados financieros de los últimos tres años y piensa desde ya en financiar una parte de la venta. Eso te abre la puerta a muchos más compradores.\n\nTres: si tienes una línea de crédito de tasa variable, revísala con tu banco esta semana... y decide si te conviene pagar una parte o pasarla a tasa fija."
+    },
+    {
+      "etiqueta": "Despedida",
+      "texto": "La tasa la decide la Fed... pero cómo te preparas y cómo negocias, eso lo decides tú. Y recuerda: si estás pensando en comprar o vender un negocio en Florida, estoy a tu orden para asesorarte, con gusto y sin compromiso. Escríbeme a alfredo arroba negociosenflorida punto com, o llámame al siete, ocho, seis... cuatro, ocho, seis... tres, seis, uno, cinco. Soy Alfredo González, de International Business Group. Suscríbete al canal Negocios en Florida... y nos vemos en el próximo ¿Qué pasa en Florida? ¡Éxito en tus negocios!"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Reuters (vía Spokesman-Review): vacantes de empleo y alza esperada de la Fed",
+      "url": "https://www.spokesman.com/stories/2026/dec/01/us-job-openings-near-2-12-year-high-in-october-lay/"
+    },
+    {
+      "nombre": "Mortgage Professional America: el bono a 10 años vuelve a superar el 5%",
+      "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/10-year-treasury-yield-pushes-back-above-5/599484"
+    },
+    {
+      "nombre": "NerdWallet: tasas de préstamos para negocios, diciembre 2026",
+      "url": "https://www.nerdwallet.com/business/loans/learn/rates-fees"
+    },
+    {
+      "nombre": "Florida Realtors: confianza del consumidor en Florida (UF/BEBR)",
+      "url": "https://www.floridarealtors.org/news-media/news-articles/2026/12/florida-consumer-sentiment-holds-steady"
+    }
+  ]
+}
