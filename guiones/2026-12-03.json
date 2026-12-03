@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-03",
+  "titulo": "G20 en Doral: cierran 70 millas del Turnpike. Cómo preparar tu negocio",
+  "duracionMin": 4,
+  "bloques": [
+    {
+      "etiqueta": "Apertura",
+      "texto": "Hola, ¿qué tal? Soy Alfredo González, corredor de negocios de Florida, y esto es ¿Qué pasa en Florida?\n\nImagínate el Turnpike... cerrado en las dos direcciones, desde la ochocientos treinta y seis hasta Palm Beach... en plena temporada navideña. Pues eso va a pasar dentro de once días. Y si tienes un negocio en el Sur de Florida... te conviene planificar desde hoy."
+    },
+    {
+      "etiqueta": "La noticia",
+      "texto": "La Patrulla de Carreteras de Florida anunció que unas setenta millas del Turnpike van a cerrar por la cumbre del G veinte. La cumbre es el catorce y el quince de diciembre en el Trump National Doral... y se esperan más de treinta países.\n\n¿Cuándo es el cierre? El lunes catorce de diciembre. Hacia el norte, el tramo entre la ochocientos treinta y seis y el Southern Boulevard, en Palm Beach, cierra más o menos de tres a siete de la tarde. Hacia el sur, el mismo tramo cierra desde las nueve de la noche hasta la una de la madrugada del martes. Y ojo... las autoridades advierten que esos horarios pueden cambiar sin aviso.\n\nPero no es solo el Turnpike. Según Telemundo cincuenta y uno, los cierres, desvíos y restricciones en Doral empiezan el once de diciembre, tres días antes de la cumbre. La alcaldesa de Doral pidió a las empresas que sus empleados trabajen desde casa esos dos días. Y el jefe de la policía de Doral recomienda horarios flexibles y menos entregas comerciales.\n\nLos comerciantes ya están preocupados. El dueño de una empresa exportadora le dijo a NBC seis que probablemente tendrá que cerrar dos o tres días... y a Telemundo le contó que eso puede afectar a sus diez trabajadores. Una barbera de la zona lo resumió así: si son varios días... nos va a afectar fuerte."
+    },
+    {
+      "etiqueta": "Qué significa para los negocios",
+      "texto": "Mira... Doral no es cualquier ciudad. Es uno de los grandes centros de almacenes, logística y exportación del condado... al lado del aeropuerto de Miami. Un cierre ahí no se queda en Doral: se siente en las entregas de toda la región.\n\n¿Quién pierde? Los negocios que viven de camiones, de entregas a tiempo y de clientes que llegan en carro. Distribuidoras, exportadores, talleres, servicios a domicilio y comercios de la zona. Y lo pierden justo en diciembre... cuando muchos se juegan las ventas del año.\n\n¿Quién puede ganar? Hoteles, restaurantes, catering, transporte privado y servicios para las delegaciones y los periodistas que llegan.\n\nY con ojos de broker te digo algo más... estas situaciones muestran qué negocios están bien organizados. Un comprador valora mucho un negocio que sabe reaccionar: con procesos claros, clientes informados y ventas que no dependen de un solo día."
+    },
+    {
+      "etiqueta": "Mi consejo",
+      "texto": "Primero... adelanta tus entregas y tus pedidos importantes antes del once de diciembre, y coordina con tus proveedores.\n\nSegundo... avisa a tus clientes desde ya. Horarios especiales, entregas a domicilio o pedidos en línea para esos días.\n\nTercero... si tu equipo puede trabajar desde casa el catorce y el quince, organízalo con tiempo. Y anota cómo te fue: esa información te sirve para el próximo gran evento... y también el día que decidas vender."
+    },
+    {
+      "etiqueta": "Despedida",
+      "texto": "Dos días de cierres se manejan mucho mejor con un buen plan... Y recuerda: si estás pensando en comprar o vender un negocio en Florida, estoy a tu orden para asesorarte, con gusto y sin compromiso. Escríbeme a alfredo arroba negociosenflorida punto com, o llámame al siete, ocho, seis... cuatro, ocho, seis... tres, seis, uno, cinco. Soy Alfredo González, de International Business Group. Suscríbete al canal Negocios en Florida... y nos vemos en el próximo ¿Qué pasa en Florida? ¡Éxito en tus negocios!"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "NBC 6: cierres por el G20 preocupan a negocios de Doral",
+      "url": "https://www.nbcmiami.com/g20-miami/summit-doral-business-impacts/3895558/"
+    },
+    {
+      "nombre": "CBS12: cierran 70 millas del Turnpike por el G20",
+      "url": "https://cbs12.com/news/local/70-mile-stretch-of-floridas-turnpike-to-close-for-g20-leaders-summit-in-december-traffic-updates-donald-trump"
+    },
+    {
+      "nombre": "Telemundo 51: comerciantes de Doral temen pérdidas",
+      "url": "https://www.telemundo51.com/noticias/local/noticias-de-miami-y-el-sur-de-florida-2-de-diciembre-2026/2856042/"
+    },
+    {
+      "nombre": "CiberCuba: horarios del cierre del Turnpike y recomendaciones",
+      "url": "https://en.cibercuba.com/noticias/2026-12-01-u1-e135253-s27061-nid347130-cerraran-70-millas-floridas-turnpike-ambas"
+    }
+  ]
+}
