@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-04",
+  "titulo": "Ley SB 1134: ciudades eliminan programas de negocios. Qué cambia para ti",
+  "duracionMin": 4,
+  "bloques": [
+    {
+      "etiqueta": "Apertura",
+      "texto": "Hola, ¿qué tal? Soy Alfredo González, corredor de negocios de Florida, y esto es ¿Qué pasa en Florida?\n\nSi tu negocio le vende a una ciudad o a un condado... o si alguna vez recibiste una ayuda de tu municipio... presta atención. A partir del primero de enero, las reglas cambian."
+    },
+    {
+      "etiqueta": "La noticia",
+      "texto": "El martes primero de diciembre, la comisión de Boynton Beach, en el condado de Palm Beach, votó por unanimidad para eliminar su programa de pequeñas empresas y empresas de minorías. Y ojo... no quitaron solo la parte de minorías. Eliminaron el programa completo, incluido el apoyo a los pequeños negocios. Así lo reportó la cadena WPTV.\n\n¿Por qué lo hicieron? Para cumplir con una nueva ley estatal... la ley del Senado mil ciento treinta y cuatro, que entra en vigor el primero de enero de dos mil veintisiete. Esa ley prohíbe a condados y municipios financiar o promover programas de diversidad, equidad e inclusión... incluidos los que dan trato preferencial por raza, etnia o sexo.\n\nY la ley tiene dientes. Según un memorando legal preparado para la Liga de Ciudades de Florida, cualquier residente podrá demandar a su ciudad o a su condado desde el primer día... y los funcionarios que la incumplan se exponen a ser suspendidos por el gobernador. Ese mismo memorando califica de muy vulnerables los programas para empresas de minorías y de mujeres... salvo los que exige la ley federal.\n\nY hay algo más para los contratistas. Antes de recibir un contrato o una subvención local, las empresas tendrán que certificar que no usan fondos de la ciudad o del condado para exigir capacitaciones de diversidad. Eso aplica a los contratos que se firmen o se renueven después del primero de enero."
+    },
+    {
+      "etiqueta": "Qué significa para los negocios",
+      "texto": "Ahora... ¿qué significa esto para los negocios del Sur de Florida?\n\nPrimero, para quien le vende al gobierno local... constructoras, empresas de limpieza, de transporte, de servicios profesionales. Si parte de tus ventas venía de una certificación de empresa de minoría o de mujer, esa ventaja puede desaparecer en muchas ciudades y condados. Vas a competir con más empresas... por precio y por experiencia.\n\nSegundo, para el pequeño negocio de barrio. En Boynton Beach, la dueña de una academia de capoeira contó que una ayuda de la ciudad le pagó publicidad en redes... y que sus inscripciones subieron sesenta y siete por ciento. Ese tipo de apoyo, allí, se acabó... y la ciudad todavía no ha anunciado un reemplazo.\n\nY tercero, si estás comprando o vendiendo un negocio. Cuando yo valoro una empresa que depende de contratos públicos, lo primero que miro es de dónde vienen los ingresos. Si una parte importante llegó gracias a una certificación especial, el comprador va a preguntar qué pasa cuando esos contratos se renueven. Eso pesa en el precio... y pesa en el financiamiento."
+    },
+    {
+      "etiqueta": "Mi consejo",
+      "texto": "Mi consejo, en tres puntos.\n\nUno... revisa tus contratos con ciudades y condados y anota cuándo se renuevan. Si se renuevan después del primero de enero, prepárate para firmar la nueva certificación... y consulta con tu abogado.\n\nDos... diversifica tus clientes. Que ningún contrato público pese tanto que, si cambia una regla, se te caiga el negocio. Busca más clientes privados... y mira también los contratos federales, donde siguen existiendo reservas para pequeñas empresas.\n\nY tres... si piensas vender en dos mil veintisiete, organiza desde ya la información de tus contratos: duración, renovaciones y requisitos. Un comprador paga más por ingresos claros y estables."
+    },
+    {
+      "etiqueta": "Despedida",
+      "texto": "Las reglas cambian... pero las oportunidades siguen ahí para quien se prepara a tiempo... Y recuerda: si estás pensando en comprar o vender un negocio en Florida, estoy a tu orden para asesorarte, con gusto y sin compromiso. Escríbeme a alfredo arroba negociosenflorida punto com, o llámame al siete, ocho, seis... cuatro, ocho, seis... tres, seis, uno, cinco. Soy Alfredo González, de International Business Group. Suscríbete al canal Negocios en Florida... y nos vemos en el próximo ¿Qué pasa en Florida? ¡Éxito en tus negocios!"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "WPTV: Boynton Beach elimina su programa de pequeñas empresas y de minorías",
+      "url": "https://www.wptv.com/news/region-s-palm-beach-county/boynton-beach/boynton-beach-ends-small-minority-owned-business-program-ahead-of-new-florida-dei-law"
+    },
+    {
+      "nombre": "WFLX: Boynton Beach ends small, minority-owned business program",
+      "url": "https://www.wflx.com/2026/12/02/boynton-beach-ends-small-minority-owned-business-program-ahead-new-florida-dei-law/"
+    },
+    {
+      "nombre": "Florida League of Cities: memorando legal sobre la ley SB 1134",
+      "url": "https://www.flcities.com/wp-content/uploads/2026/06/DEI-Legal-Advisory-Memorandum.pdf"
+    },
+    {
+      "nombre": "Government Contractor Compliance Update: qué deben saber contratistas y proveedores",
+      "url": "https://www.governmentcontractorcomplianceupdate.com/2026/05/12/floridas-new-dei-ban-for-local-governments-what-contractors-and-vendors-need-to-know/"
+    }
+  ]
+}
